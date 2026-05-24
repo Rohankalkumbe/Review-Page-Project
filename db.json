@@ -1,0 +1,39 @@
+{
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Pranit",
+      "job": "Frontend Developer",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "text": "Angular has completely improved my workflow. The component structure and reusable services make development faster and cleaner."
+    },
+    {
+      "id": 2,
+      "name": "Gayatri",
+      "job": "UI/UX Designer",
+      "image": "https://randomuser.me/api/portraits/women/21.jpg",
+      "text": "The review page design feels modern and responsive. I really liked the smooth animations and simple user experience."
+    },
+    {
+      "id": 3,
+      "name": "Rohan",
+      "job": "Software Engineer",
+      "image": "https://randomuser.me/api/portraits/men/32.jpg",
+      "text": "Using Angular standalone components helped reduce unnecessary complexity in my projects. Routing and state management are easier now."
+    },
+    {
+      "id": 4,
+      "name": "Lili",
+      "job": "Backend Developer",
+      "image": "https://randomuser.me/api/portraits/women/45.jpg",
+      "text": "The API integration experience was smooth and efficient. Angular HttpClient makes handling REST APIs straightforward."
+    },
+    {
+      "id": 5,
+      "name": "Kunal",
+      "job": "Full Stack Developer",
+      "image": "https://randomuser.me/api/portraits/men/56.jpg",
+      "text": "This review project is perfect for practicing Angular basics like property binding, event handling, and component communication."
+    }
+  ]
+}
